@@ -83,6 +83,7 @@ Each record has: `IP`, `Port`, `Protocol`, `Address`, `Url`, `Country`, `Anonymi
 - Some sources go offline or rate-limit; the script skips them and keeps going.
 - SOCKS checks confirm the proxy handshake. That means the proxy is up, not that its exit IP is clean.
 - Validation is parallel but still bounded by your timeout. For big lists, start with `-MaxValidate`.
+- ah readme.md build with ai im lazy as fuck to make one
 
 ## License
 
